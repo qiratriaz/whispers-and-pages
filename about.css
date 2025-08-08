@@ -1,0 +1,75 @@
+
+body {
+        font-family: 'Georgia', serif;
+        background-color: #f9f6f1;
+        margin: 0;
+        padding: 0;
+        color: #4b3832;
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 40px;
+    }
+
+    h1, h2 {
+        text-align: center;
+        color: #3e2723;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        margin-top: 40px;
+        font-size: 1.8em;
+    }
+
+    p {
+        font-size: 1.1em;
+        margin: 15px 0;
+        text-align: center;
+    }
+
+    .collections {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .collection {
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        flex: 1 1 calc(45% - 20px);
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+
+    .collection:hover {
+        transform: scale(1.03);
+    }
+
+    .cta {
+        background-color: #8d6e63;
+        color: white;
+        padding: 15px 25px;
+        text-align: center;
+        border-radius: 30px;
+        display: inline-block;
+        margin-top: 30px;
+        font-size: 1.2em;
+        text-decoration: none;
+        transition: background 0.3s ease;
+    }
+
+    .cta:hover {
+        background-color: #6d4c41;
+    }
